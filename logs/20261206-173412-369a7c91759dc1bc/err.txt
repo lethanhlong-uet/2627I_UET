@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3dh05rv7\main.py", line 6
+    b=songuyen.count(songuyen[x]))
+                                 ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-akzgl099\main.py", line 6
+    b=songuyen.count(songuyen[x]))
+                                 ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0u39psjs\main.py", line 6
+    b=songuyen.count(songuyen[x]))
+                                 ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0kdua9yt\main.py", line 6
+    b=songuyen.count(songuyen[x]))
+                                 ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xew_knqr\main.py", line 6
+    b=songuyen.count(songuyen[x]))
+                                 ^
+SyntaxError: unmatched ')'

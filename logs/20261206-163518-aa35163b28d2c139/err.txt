@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fd7as1t_\main.py", line 4, in <module>
+    d=tuple(c)
+TypeError: 'NoneType' object is not iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bbf739ir\main.py", line 4, in <module>
+    d=tuple(c)
+TypeError: 'NoneType' object is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ahw05mvj\main.py", line 4, in <module>
+    d=tuple(c)
+TypeError: 'NoneType' object is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7qcfb6jf\main.py", line 4, in <module>
+    d=tuple(c)
+TypeError: 'NoneType' object is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bfde027k\main.py", line 4, in <module>
+    d=tuple(c)
+TypeError: 'NoneType' object is not iterable

@@ -1,0 +1,7 @@
+a=list(map(input().split()))
+b=tuple(a)
+print(b[0])
+print(b[-1])
+a.reverse()
+c=tuple(a)
+print(c)

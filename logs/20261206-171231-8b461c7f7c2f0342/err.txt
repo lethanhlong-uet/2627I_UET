@@ -1,0 +1,26 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-okix16ul\main.py", line 7, in <module>
+    b=tuple(i,h)
+TypeError: tuple expected at most 1 argument, got 2
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ta1luqnt\main.py", line 7, in <module>
+    b=tuple(i,h)
+TypeError: tuple expected at most 1 argument, got 2
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hnq5zu0t\main.py", line 7, in <module>
+    b=tuple(i,h)
+TypeError: tuple expected at most 1 argument, got 2
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-odrn3o62\main.py", line 7, in <module>
+    b=tuple(i,h)
+TypeError: tuple expected at most 1 argument, got 2
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-clr_1hec\main.py", line 9, in <module>
+    print(sort(lst))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?

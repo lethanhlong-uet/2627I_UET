@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vi3pusv_\main.py", line 1, in <module>
+    q
+NameError: name 'q' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-c662cf8x\main.py", line 1, in <module>
+    q
+NameError: name 'q' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vs128zlo\main.py", line 1, in <module>
+    q
+NameError: name 'q' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2r2obvu8\main.py", line 1, in <module>
+    q
+NameError: name 'q' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-o9q71_fq\main.py", line 1, in <module>
+    q
+NameError: name 'q' is not defined
